@@ -274,7 +274,7 @@ Com 1 milhão de contratos, a log-loss mínima de validação é 0,1910 no model
 
 Fazer contas sem premissa não substitui a premissa. Dentro da região coberta, as contas do modelo C quase não mudam nada. Fora dela, reduzem parte do erro (no prático, com 1 milhão de contratos, 33% do erro do modelo A), mas o modelo continua subestimando o risco; no geométrico, elas deixaram a extrapolação instável e, com poucos dados, a pioraram. Das contas testadas, só a conta certa, a do modelo B, levou a estrutura do problema para fora da caixa, porque o risco depende dela do mesmo jeito nos dois segmentos e porque o comprometimento do produto novo continua dentro da faixa de treino.
 
-A pergunta que importa não é "quantos dados eu tenho?", e sim "onde estão os meus dados?".
+Volume e cobertura são as duas condições: dentro da região coberta, o volume ensina a forma ao modelo; fora dela, só a conta certa leva a forma junto. E fica a pergunta: como saber, em cada problema, qual é essa conta?
 
 ## Relação com outros trabalhos
 
