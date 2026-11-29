@@ -1,0 +1,10 @@
+imageio-ffmpeg==0.8.2
+lightgbm==4.7.0
+matplotlib==3.11.2
+numpy==2.4.6
+pandas==3.1.1
+pillow==13.0.0
+scikit-learn==1.9.1
+# para executar o notebook pela linha de comando
+ipykernel==7.4.0
+nbconvert==7.17.2
